@@ -43,7 +43,7 @@ Label plus box is a process: **Win work › Pricing › Quotes › Send quotes**
 - **Markdown files**: one per function (`01-win-work.md` and so on) plus a combined `process-map.md`, so you can pick up where you left off
 - **Notion (optional)**: two linked databases, Systems and Processes, grouped by function and kept in sync. Syncing never deletes a process page that already has content in it.
 
-See [`examples/caulderbrook/`](examples/caulderbrook/) for a full map from a sample domestic contractor (3 in the office, 6 on site): 7 functions, 25 systems, 99 processes. Some rooms in the example were filled with defaults while testing and are marked as not yet checked.
+**[View the example process map](https://calummackenzie.github.io/excend-skills/process-map-builder/examples/caulderbrook/process-map.html)** (opens as a web page), or browse the files in [`examples/caulderbrook/`](examples/caulderbrook/). It's a full map from a sample domestic contractor (3 in the office, 6 on site): 7 functions, 25 systems, 99 processes. Some rooms in the example were filled with defaults while testing and are marked as not yet checked.
 
 ## Install
 

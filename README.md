@@ -30,6 +30,8 @@ Read the `SKILL.md` first. It's plain text, so you can see exactly what the assi
 
 Each skill has an `examples/` folder with real output from a sample company, so you can see what you'll get before you start.
 
+- [Process map builder: example map](https://calummackenzie.github.io/excend-skills/process-map-builder/examples/caulderbrook/process-map.html)
+
 ## Feedback
 
 Spotted something that doesn't fit how contractors work? Open an issue or get in touch at [excend.io](https://excend.io).
