@@ -33,3 +33,7 @@ Each skill has an `examples/` folder with real output from a sample company, so 
 ## Feedback
 
 Spotted something that doesn't fit how contractors work? Open an issue or get in touch at [excend.io](https://excend.io).
+
+## Licence
+
+MIT. Use, adapt and share these skills freely. See [LICENSE](LICENSE).
