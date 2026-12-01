@@ -9,6 +9,7 @@ A skill is a set of instructions your AI assistant follows the same way every ti
 | Skill | What it does | Time |
 |---|---|---|
 | [Process map builder](process-map-builder/) | Walks you through the seven functions of your business and writes down every process the company already runs. Produces a branded HTML process map, markdown files, and an optional sync to Notion. | 10 to 15 minutes per function |
+| [Idea capture](idea/) | Type `/idea` and dictate an idea however it comes out. It suggests a name, checks you haven't logged it before, asks up to five follow-ups in one go and saves it to a Notion Ideas database, with optional research. | 2 to 3 minutes per idea |
 
 ## Install a skill
 
